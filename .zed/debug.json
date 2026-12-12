@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Debug sudoku (puzzles/easy.txt)",
+    "adapter": "GDB",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/main",
+    "args": ["puzzles/easy.txt"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "build": {
+      "command": "make"
+    }
+  },
+  {
+    "label": "Debug sudoku (puzzles/hard.txt)",
+    "adapter": "GDB",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/main",
+    "args": ["puzzles/hard.txt"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "build": {
+      "command": "make"
+    }
+  }
+]
